@@ -2,6 +2,10 @@
 
 This is a simple project, created in just over 30 minutes, that contains a one-page CV (Curriculum Vitae) built using only HTML.
 
+## Project URL
+
+- https://roadmap.sh/projects/single-page-cv
+
 ## Features
 
 - One-page layout
